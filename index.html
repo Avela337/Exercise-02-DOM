@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Profile Card</title>
+    <script src=".//profile.js" defer></script>
+    <style id="active-status">
+        body{
+            background-color: #f3f4f6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+
+        }
+        .profileCard{
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            padding: 24px;
+            width: 320px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid #e5e7eb;
+        }
+        .profileCard.active-status{
+            background-color: #f0fdf4;
+            border-color:#4ade80;
+            box-shadow: 0 10px 30px rgba(74,222,128,0.15);
+        }
+        .profileImage{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 16px;
+            border: 3px solid #3b82f6;
+        }
+        .prfileRole{
+            font-size: 0.95rem;
+            color: #6b7280;
+            margin: 0 0 20px 0;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .profileName{
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin: 0 0 4px 0;
+        }
+        .button-group{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        button{
+            background-color: #3b82f6;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s,transform 0.1s;
+        }
+        button:hover{
+            background-color: #2563eb;
+        }
+        button:active{
+            transform: scale(0.98);
+        }
+        #toggleStatusBtn{
+            background-color: #10b981;
+        }
+        #changeImageBtn{
+            background-color: #6b7280;
+        }
+        #changeImageBtn:hover{
+            background-color: #4b5563;
+        }
+        .active-status{
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+<body>
+    <div class="profileCard" id="profileCard" >
+        <img src="" id="profileImage" alt="placeholder">
+        <h2 class="profileName" id="profileName">Avela Gxotiwe</h2>
+        <p class="profileRole" id="profileRole">Sofware Developer</p>
+        <p class="profileBio" id="profileBio">Passionate about coding and learning new technologies</p>
+        <div class="button-group">
+        <button id="updateNameBtn">Update Name</button>
+        <button id="updateRoleBtn">Update Role</button>
+        <button id="toggleStatusBtn">Toggle active Status</button>
+        <button id="changeImageBtn">Change Image</button>
+        </div>
+    </div>
+</body>
+</html>
